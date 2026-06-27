@@ -1,0 +1,35 @@
+[project]
+name = "cortyxtower-tui"
+version = "0.1.0"
+description = "CortyxTower TUI – Terminal User Interface for the CortyxTower LLM Orchestrator"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "PsyloPilot" }
+]
+requires-python = ">=3.10"
+
+dependencies = [
+    "textual>=0.58.0",
+    "requests>=2.32.0"
+]
+
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Environment :: Console",
+    "Operating System :: OS Independent"
+]
+
+[project.urls]
+Homepage = "https://github.com/PsyloPilot/CortyxTowerTUI"
+Repository = "https://github.com/PsyloPilot/CortyxTowerTUI"
+Issues = "https://github.com/PsyloPilot/CortyxTowerTUI/issues"
+
+
+[tool.setuptools]
+package-dir = { "" = "." }
+
+[tool.setuptools.packages.find]
+include = ["cortyxtower_tui*"]
