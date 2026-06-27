@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Virtual Environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Cache
+.cache/
+*.cache
+*.mypy_cache/
+*.pytest_cache/
+*.ruff_cache/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / Distribution
+dist/
+build/
+tmp/
+logs/
+
+# Textual / TUI runtime artifacts
+.textual/
+
+# CortyxTowerTUI local runtime state
+.cortyxtower_tui/
